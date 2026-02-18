@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FFC6680C-1E24-42D2-9DF3-30A0C4467292}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Login</RootNamespace>
+    <AssemblyName>Login</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\Conexion.cs" />
+    <Compile Include="Pantallas\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\PantallaCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\PantallaCompras.Designer.cs">
+      <DependentUpon>PantallaCompras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\ConfirmarNuevoArqueo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\ConfirmarNuevoArqueo.Designer.cs">
+      <DependentUpon>ConfirmarNuevoArqueo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Datos_Compartidos.cs" />
+    <Compile Include="Classes\Encripcion.cs" />
+    <Compile Include="Pantallas\AbrirArqueo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\AbrirArqueo.Designer.cs">
+      <DependentUpon>AbrirArqueo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\ArqueoPendiente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\ArqueoPendiente.Designer.cs">
+      <DependentUpon>ArqueoPendiente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Compartir.cs" />
+    <Compile Include="Pantallas\Empleados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\Empleados.Designer.cs">
+      <DependentUpon>Empleados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\Facturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\Facturas.Designer.cs">
+      <DependentUpon>Facturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\Inventario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\Inventario.Designer.cs">
+      <DependentUpon>Inventario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\MenuCajero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\MenuCajero.Designer.cs">
+      <DependentUpon>MenuCajero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\MenuGerente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\MenuGerente.Designer.cs">
+      <DependentUpon>MenuGerente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\PreguntaSeguridad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\PreguntaSeguridad.Designer.cs">
+      <DependentUpon>PreguntaSeguridad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\PrimerLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\PrimerLogin.Designer.cs">
+      <DependentUpon>PrimerLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\ProductosEscasos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\ProductosEscasos.Designer.cs">
+      <DependentUpon>ProductosEscasos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pantallas\Producto_Terminado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\Producto_Terminado.Designer.cs">
+      <DependentUpon>Producto_Terminado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Pantallas\Proveedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pantallas\Proveedores.Designer.cs">
+      <DependentUpon>Proveedores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SaborDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SaborDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SaborDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SaborDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Validacion.cs" />
+    <Compile Include="Classes\Validar.cs" />
+    <EmbeddedResource Include="Pantallas\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\PantallaCompras.resx">
+      <DependentUpon>PantallaCompras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\ConfirmarNuevoArqueo.resx">
+      <DependentUpon>ConfirmarNuevoArqueo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\AbrirArqueo.resx">
+      <DependentUpon>AbrirArqueo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\ArqueoPendiente.resx">
+      <DependentUpon>ArqueoPendiente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\Empleados.resx">
+      <DependentUpon>Empleados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\Facturas.resx">
+      <DependentUpon>Facturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\Inventario.resx">
+      <DependentUpon>Inventario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\MenuCajero.resx">
+      <DependentUpon>MenuCajero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\MenuGerente.resx">
+      <DependentUpon>MenuGerente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\PreguntaSeguridad.resx">
+      <DependentUpon>PreguntaSeguridad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\PrimerLogin.resx">
+      <DependentUpon>PrimerLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\ProductosEscasos.resx">
+      <DependentUpon>ProductosEscasos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pantallas\Producto_Terminado.resx">
+      <DependentUpon>Producto_Terminado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Pantallas\Proveedores.resx">
+      <DependentUpon>Proveedores.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SaborDataSet.xsc">
+      <DependentUpon>SaborDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SaborDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SaborDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SaborDataSet.xss">
+      <DependentUpon>SaborDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SaborDataSet1.xsc">
+      <DependentUpon>SaborDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SaborDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SaborDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SaborDataSet1.xss">
+      <DependentUpon>SaborDataSet1.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Pantallas\Resources\Fondo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\Fondo.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,541 @@
+c:\users\alejandro\documents\visual studio 2015\Projects\Login\Login\bin\Debug\Login.exe.config
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\bin\Debug\Login.exe
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\bin\Debug\Login.pdb
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.exe
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.pdb
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\ALEJANDRO\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.PrimerLogin.resources
+F:\Otros\Login\Login\bin\Debug\Login.exe.config
+F:\Otros\Login\Login\obj\Debug\Login.exe
+F:\Otros\Login\Login\obj\Debug\Login.pdb
+F:\Otros\Login\Login\bin\Debug\Login.exe
+F:\Otros\Login\Login\bin\Debug\Login.pdb
+F:\Otros\Login\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+F:\Otros\Login\Login\obj\Debug\Login.frmLogin.resources
+F:\Otros\Login\Login\obj\Debug\Login.MenuGerente.resources
+F:\Otros\Login\Login\obj\Debug\Login.PrimerLogin.resources
+F:\Otros\Login\Login\obj\Debug\Login.Properties.Resources.resources
+F:\Otros\Login\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\bin\Debug\Login.exe.config
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.exe
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\bin\Debug\Login.exe
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\bin\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Login\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Janis\Desktop\Avance 7 y 8\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Josué\Desktop\Corregido\Avance 7 y 8\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Lemessen\Desktop\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Lemessen\Desktop\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Lemessen\Desktop\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Lemessen\Desktop\ParteLuisEmpleados\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Lemessen\Desktop\ParteLuisEmpleados\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Lemessen\Desktop\ParteLuisEmpleados\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Vitelolo\Desktop\ParteLuisEmpleados\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Vitelolo\Desktop\ParteLuisEmpleados\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Vitelolo\Desktop\ParteLuisEmpleados\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.csprojAssemblyReference.cache
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.cache
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Fer\Downloads\Sabor-20180723T045255Z-001\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Eunice Alexandra\Downloads\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Vitelolo\Desktop\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Vitelolo\Desktop\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Vitelolo\Desktop\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Josué\Downloads\Telegram Desktop\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.exe
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\bin\Debug\Login.exe
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Eunice Alexandra\Documents\ViviSprint1PruebaInicialYCorrecciones\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eunice Alexandra\Documents\Visual Studio 2015\Projects\Sabor\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\bin\Debug\Login.exe.config
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.exe
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.pdb
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\bin\Debug\Login.exe
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\bin\Debug\Login.pdb
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.Empleados.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.Inventario.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\ALEJANDRO\Desktop\Sabor\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Lemessen\Desktop\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\Vitelolo\Desktop\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Janis\Downloads\Telegram Desktop\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\bin\Debug\Login.exe.config
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.exe
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.pdb
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\bin\Debug\Login.exe
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\bin\Debug\Login.pdb
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+E:\Programa y Base de Datos\Todo\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\Owner\Documents\Proyectos C#\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\EUNICE\Desktop\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\EUNICE\Desktop\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Eguigurens91\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminar.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarEm.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AceptarEliminarProve.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\EUNICE\Desktop\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\EUNICE\Desktop\Prueba y Documentacion\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.CrearCombo.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\ALEJANDRO\Desktop\III Periodo 2018\Prueba\SaborBack\Sabor\MARIEL\Entre Sabores\Entre Sabores\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ProductosTerminados.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PantallaCompras.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PantallaCompras.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ProductosTerminados.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\Eguigurens91\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PantallaCompras.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.ProductosTerminados.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\EUNICE\Desktop\COMPLETOSABOR\COMPLETOSABOR\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\bin\Debug\Login.exe.config
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.exe
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.pdb
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\bin\Debug\Login.exe
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\bin\Debug\Login.pdb
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.csprojResolveAssemblyReference.cache
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.PantallaCompras.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.ConfirmarNuevoArqueo.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.AbrirArqueo.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.ArqueoPendiente.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.Empleados.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.Facturas.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.Inventario.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.frmLogin.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.MenuCajero.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.MenuGerente.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.PreguntaSeguridad.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.PrimerLogin.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.ProductosEscasos.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.ProductosTerminados.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.Properties.Resources.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.Proveedores.resources
+C:\Users\ALEJANDRO\Documents\Sabor2.0\Login\obj\Debug\Login.csproj.GenerateResource.Cache
